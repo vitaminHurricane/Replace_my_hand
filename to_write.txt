@@ -1,0 +1,41 @@
+the text you want to write:
+{
+    example
+    {
+    "$schema": "https://sylveon.dev/TranslucentTB/schema",
+    "start_on_boot": true,
+    "desktop_appearance": {
+        "accent": "acrylic",
+        "color": "#00000000",
+        "show_peek": false,
+        "show_line": false
+    },
+    "visible_window_appearance": {
+        "enabled": false,
+        "accent": "clear",
+        "color": "#00000000",
+        "show_peek": true,
+        "show_line": false,
+        "rules": {
+        "window_class": {},
+        "window_title": {},
+        "process_name": {}
+        }
+    },
+    "battery_saver_appearance": {
+        "enabled": false,
+        "accent": "opaque",
+        "color": "#00000000",
+        "show_peek": true,
+        "show_line": false
+    },
+    "ignored_windows": {
+        "window_class": [],
+        "window_title": [],
+        "process_name": []
+    },
+    "hide_tray": false,
+    "disable_saving": false,
+    "verbosity": "warn"
+    }
+}
